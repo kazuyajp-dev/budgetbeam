@@ -22,3 +22,5 @@ python -m budgetbeam --help
 - [ ] Simple charts output to SVG
 - [ ] Cloud sync via Git remote (no server)
 
+
+export: budgetbeam export --help (todo)
