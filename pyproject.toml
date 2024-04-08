@@ -1,0 +1,10 @@
+[project]
+name = "budgetbeam"
+version = "0.0.1"
+description = "Tiny CLI for personal expense tracking"
+requires-python = ">=3.9"
+readme = "README.md"
+license = {text = "MIT"}
+
+[project.scripts]
+budgetbeam = "budgetbeam.cli:main"
