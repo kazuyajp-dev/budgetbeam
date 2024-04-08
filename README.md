@@ -1,3 +1,4 @@
+# Expense tracking CLI
 # BudgetBeam
 
 A lightweight CLI to track personal expenses, categorize them, and generate simple summaries. Built for solo weekend hacking and daily budgeting.
